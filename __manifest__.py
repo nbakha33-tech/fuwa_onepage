@@ -1,4 +1,4 @@
-﻿{
+{
     'name': 'FUWA OnePage Demo',
     'version': '1.0',
     'summary': 'Demo OnePage FUWA trên Odoo',

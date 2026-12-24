@@ -1,1 +1,1 @@
-﻿from . import sales
+from . import sales
